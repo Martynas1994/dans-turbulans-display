@@ -1,43 +1,43 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:42:58+00:00",
+  "generated_at": "2026-12-11T10:16:15+00:00",
   "platforms": {
     "youtube": {
       "status": "ok",
-      "last_successful_at": "2026-12-10T19:42:56+00:00",
-      "fetched_at": "2026-12-10T19:42:56+00:00",
+      "last_successful_at": "2026-12-11T10:16:13+00:00",
+      "fetched_at": "2026-12-11T10:16:13+00:00",
       "metrics": {
         "subscribers": {
-          "value": 419,
+          "value": 423,
           "metric": "subscribers",
-          "fetched_at": "2026-12-10T19:42:56+00:00",
+          "fetched_at": "2026-12-11T10:16:13+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
             "value": null,
             "metric": "change_24h",
             "status": "unavailable",
-            "fetched_at": "2026-12-10T19:42:56+00:00"
+            "fetched_at": "2026-12-11T10:16:13+00:00"
           }
         }
       }
     },
     "spotify": {
       "status": "ok",
-      "last_successful_at": "2026-12-10T19:42:57+00:00",
-      "fetched_at": "2026-12-10T19:42:57+00:00",
+      "last_successful_at": "2026-12-11T10:16:14+00:00",
+      "fetched_at": "2026-12-11T10:16:14+00:00",
       "metrics": {
         "monthly_listeners": {
-          "value": 1200,
+          "value": 1400,
           "metric": "monthly_listeners",
-          "fetched_at": "2026-12-10T19:42:57+00:00",
+          "fetched_at": "2026-12-11T10:16:14+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
             "value": null,
             "metric": "change_24h",
             "status": "unavailable",
-            "fetched_at": "2026-12-10T19:42:57+00:00"
+            "fetched_at": "2026-12-11T10:16:14+00:00"
           }
         }
       }
@@ -59,20 +59,20 @@
     },
     "facebook": {
       "status": "ok",
-      "last_successful_at": "2026-12-10T19:42:57+00:00",
-      "fetched_at": "2026-12-10T19:42:57+00:00",
+      "last_successful_at": "2026-12-11T10:16:14+00:00",
+      "fetched_at": "2026-12-11T10:16:14+00:00",
       "metrics": {
         "followers": {
-          "value": 663,
+          "value": 664,
           "metric": "followers",
-          "fetched_at": "2026-12-10T19:42:57+00:00",
+          "fetched_at": "2026-12-11T10:16:14+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
             "value": null,
             "metric": "change_24h",
             "status": "unavailable",
-            "fetched_at": "2026-12-10T19:42:57+00:00"
+            "fetched_at": "2026-12-11T10:16:14+00:00"
           }
         }
       }
