@@ -1,43 +1,45 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T06:27:29+00:00",
+  "generated_at": "2026-12-15T05:10:27+00:00",
   "platforms": {
     "youtube": {
       "status": "ok",
-      "last_successful_at": "2026-12-14T06:27:27+00:00",
-      "fetched_at": "2026-12-14T06:27:27+00:00",
+      "last_successful_at": "2026-12-15T05:10:25+00:00",
+      "fetched_at": "2026-12-15T05:10:25+00:00",
       "metrics": {
         "subscribers": {
-          "value": 462,
+          "value": 464,
           "metric": "subscribers",
-          "fetched_at": "2026-12-14T06:27:27+00:00",
+          "fetched_at": "2026-12-15T05:10:25+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
-            "value": null,
+            "value": 2,
             "metric": "change_24h",
-            "status": "unavailable",
-            "fetched_at": "2026-12-14T06:27:27+00:00"
+            "status": "ok",
+            "fetched_at": "2026-12-15T05:10:25+00:00",
+            "baseline_fetched_at": "2026-12-14T06:27:27+00:00"
           }
         }
       }
     },
     "spotify": {
       "status": "ok",
-      "last_successful_at": "2026-12-14T06:27:28+00:00",
-      "fetched_at": "2026-12-14T06:27:28+00:00",
+      "last_successful_at": "2026-12-15T05:10:25+00:00",
+      "fetched_at": "2026-12-15T05:10:25+00:00",
       "metrics": {
         "monthly_listeners": {
-          "value": 3500,
+          "value": 3900,
           "metric": "monthly_listeners",
-          "fetched_at": "2026-12-14T06:27:28+00:00",
+          "fetched_at": "2026-12-15T05:10:25+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
-            "value": null,
+            "value": 400,
             "metric": "change_24h",
-            "status": "unavailable",
-            "fetched_at": "2026-12-14T06:27:28+00:00"
+            "status": "ok",
+            "fetched_at": "2026-12-15T05:10:25+00:00",
+            "baseline_fetched_at": "2026-12-14T06:27:28+00:00"
           }
         }
       }
@@ -59,20 +61,21 @@
     },
     "facebook": {
       "status": "ok",
-      "last_successful_at": "2026-12-14T06:27:28+00:00",
-      "fetched_at": "2026-12-14T06:27:28+00:00",
+      "last_successful_at": "2026-12-15T05:10:27+00:00",
+      "fetched_at": "2026-12-15T05:10:27+00:00",
       "metrics": {
         "followers": {
-          "value": 676,
+          "value": 679,
           "metric": "followers",
-          "fetched_at": "2026-12-14T06:27:28+00:00",
+          "fetched_at": "2026-12-15T05:10:27+00:00",
           "status": "ok",
           "stale": false,
           "change_24h": {
-            "value": null,
+            "value": 3,
             "metric": "change_24h",
-            "status": "unavailable",
-            "fetched_at": "2026-12-14T06:27:28+00:00"
+            "status": "ok",
+            "fetched_at": "2026-12-15T05:10:27+00:00",
+            "baseline_fetched_at": "2026-12-14T06:27:28+00:00"
           }
         }
       }
